@@ -1,0 +1,387 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F5EF;
+    color: #38251D;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #38251D;
+}
+
+/* HEADER */
+
+header {
+    background-color: #38251D;
+    color: white;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #F8F5EF;
+}
+
+header nav a {
+    color: #F8F5EF;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+header nav a:hover {
+    color: #D4A676;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background-color: #B78352;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background-color: #795548;
+}
+
+/* HOME HERO BANNER */
+
+.hero {
+    background-image:
+        linear-gradient(rgba(35, 22, 16, 0.55), rgba(35, 22, 16, 0.55)),
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 160px 20px;
+}
+
+.hero h1 {
+    color: #F8F5EF;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #E9DFD2;
+    font-size: 19px;
+}
+
+/* INTRO */
+
+.intro, .visit-us {
+    background-color: #E9DFD2;
+    text-align: center;
+    padding: 80px 30px;
+}
+
+.intro h2, .visit-us h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.intro a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #795548;
+}
+
+/* COMMON SECTIONS */
+
+.featured-menu, .food-section,
+.signature-creations, .cafe-atmosphere,
+.gallery-preview, .gallery-section {
+    text-align: center;
+    padding: 80px 30px;
+}
+
+.featured-menu h2, .food-section h2,
+.signature-creations h2, .cafe-atmosphere h2,
+.gallery-preview h2, .gallery-section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* GRID LAYOUTS */
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.three-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 35px auto;
+}
+
+.menu-items div, .two-columns div,
+.three-columns div {
+    background-color: #E9DFD2;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.menu-items h3, .two-columns h3,
+.three-columns h3 {
+    margin-bottom: 12px;
+}
+
+/* COFFEE EXPERIENCE */
+
+.coffee-experience {
+    background-color: #38251D;
+    color: white;
+    text-align: center;
+    padding: 80px 30px;
+}
+
+.coffee-experience h2 {
+    color: #F8F5EF;
+    font-size: 36px;
+}
+
+.coffee-experience p {
+    color: #E9DFD2;
+}
+
+.coffee-experience .three-columns div {
+    background-color: #795548;
+}
+
+.coffee-experience h3 {
+    color: white;
+}
+
+/* OTHER HOME SECTIONS */
+
+.food-section {
+    background-color: #F8F5EF;
+}
+
+.signature-creations {
+    background-color: #E9DFD2;
+}
+
+.cafe-atmosphere {
+    background-color: #E9DFD2;
+}
+
+.brand-statement {
+    background-color: #38251D;
+    color: white;
+    text-align: center;
+    padding: 90px 25px;
+}
+
+.brand-statement h2 {
+    color: #F8F5EF;
+    font-size: 36px;
+}
+
+.brand-statement blockquote {
+    color: #E9DFD2;
+    font-size: 25px;
+    margin: 25px;
+    font-style: italic;
+}
+
+/* HOME GALLERY PREVIEW */
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* GALLERY HERO BANNER */
+
+.gallery-hero {
+    background-image:
+        linear-gradient(rgba(35, 22, 16, 0.55), rgba(35, 22, 16, 0.55)),
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 140px 20px;
+}
+
+.gallery-hero h1 {
+    color: #F8F5EF;
+    font-size: 50px;
+}
+
+.gallery-hero p {
+    color: #E9DFD2;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* GALLERY CATEGORIES */
+
+.gallery-categories {
+    margin: 30px 0;
+}
+
+.gallery-categories a {
+    display: inline-block;
+    background-color: #E9DFD2;
+    color: #38251D;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.gallery-categories a:hover {
+    background-color: #B78352;
+    color: white;
+}
+
+/* GALLERY IMAGES */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.gallery-grid figure {
+    background-color: #E9DFD2;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.gallery-grid figcaption {
+    padding: 12px;
+    font-weight: bold;
+}
+
+/* FOLLOW SECTION */
+
+.follow-section {
+    background-color: #E9DFD2;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.follow-section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #211A17;
+    color: #F8F5EF;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    color: #F8F5EF;
+}
+
+footer p {
+    color: #E9DFD2;
+    margin: 15px 0;
+}
+
+footer nav {
+    margin: 20px 0;
+}
+
+footer nav a {
+    color: #F8F5EF;
+    text-decoration: none;
+    margin: 10px;
+}
+
+footer nav a:hover {
+    color: #D4A676;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    header nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h1, .gallery-hero h1 {
+        font-size: 35px;
+    }
+
+    .menu-items, .two-columns,
+    .three-columns, .gallery-grid,
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero, .gallery-hero {
+        padding: 90px 15px;
+    }
+
+    .gallery-grid img {
+        height: 230px;
+    }
+}
